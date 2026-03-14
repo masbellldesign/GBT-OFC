@@ -1,6 +1,8 @@
 discord-bot
 │
 ├── index.js
+client.login(process.env.MTQ4MjIzMzE0MTMyNTQ2NzgwMg.GwJHck.7lMtialSes7nq9GOsXlOlFo6cBz4ScfisOk-q4
+);
 └── package.json
 {
   "name": "GBT OFC",
